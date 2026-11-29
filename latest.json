@@ -1,0 +1,8 @@
+{
+  "versionCode": 1,
+  "versionName": "0.1.0",
+  "apkUrl": "https://raw.githubusercontent.com/quantari-solutions/quantari-kitchen-releases/main/QuantariKitchen-0.1.0.apk",
+  "sha256": "fc97de54735d2b4e0663fe3226f585b68844c859757441bb661c3b07854bf545",
+  "sizeBytes": 31395288,
+  "notes": "First version of the Quantari Kitchen staff app."
+}
