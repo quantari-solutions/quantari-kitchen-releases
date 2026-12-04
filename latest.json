@@ -1,8 +1,8 @@
 {
-  "versionCode": 1,
-  "versionName": "0.1.0",
-  "apkUrl": "https://raw.githubusercontent.com/quantari-solutions/quantari-kitchen-releases/main/QuantariKitchen-0.1.0.apk",
-  "sha256": "fc97de54735d2b4e0663fe3226f585b68844c859757441bb661c3b07854bf545",
-  "sizeBytes": 31395288,
-  "notes": "First version of the Quantari Kitchen staff app."
+  "versionCode": 2,
+  "versionName": "0.1.1",
+  "apkUrl": "https://raw.githubusercontent.com/quantari-solutions/quantari-kitchen-releases/main/QuantariKitchen-0.1.1.apk",
+  "sha256": "6da325ff540beb09d484d02b4336cb77383f87aa9e3f715bb9c69a0166de1735",
+  "sizeBytes": 31395632,
+  "notes": "Connects the app to the Quantari Kitchen demo server, so you can sign in with the demo logins. Sign-in waits for a sleeping server to wake up. Removes permissions the app doesn't need."
 }
